@@ -1,0 +1,95 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base body font */
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* colors */
+@theme {
+  --color-primary: #ff5252;
+}
+
+/* Headline font helper */
+.font-headline {
+  font-family: 'Manrope', sans-serif;
+}
+
+/* Material Symbols default style */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Filled star variant (used in testimonials) */
+.material-symbols-outlined.fill-1 {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.container {
+  width: 98%;
+  margin: auto;
+}
+
+
+/* Swiper button styles */
+/* Default slider button styles */
+.swiper-button-next, .swiper-button-prev{
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  width: 40px !important; 
+  height: 40px !important; 
+  background: #fff !important; 
+  border-radius: 100% !important; 
+  box-shadow: 0 1px 3px #0000001f, 0 1px 2px #0000003d !important;
+}
+
+.swiper-button-next svg, .swiper-button-prev svg{
+  color: #000 !important; 
+  width: 10px !important; 
+  font-size: 20px !important;
+}
+
+.swiper-button-next:hover, .swiper-button-prev:hover{
+  @apply !bg-primary
+}
+
+.swiper-button-next:hover svg, .swiper-button-prev:hover svg{
+  color: #fff !important;
+}
+
+/* ===== WebKit browsers (Chrome, Edge, Safari) ===== */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1; /* track background */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #093a67; /* handle color */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #062944; /* darker on hover */
+}
+
+/* ===== Firefox support ===== */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #093a67 #f1f1f1;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
